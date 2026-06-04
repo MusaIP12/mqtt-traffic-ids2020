@@ -1,0 +1,16 @@
+%YAML 1.1
+---
+default-rule-path: ./rules
+
+rule-files:
+  - mqttnew.rules
+
+outputs:
+  - eve-log:
+      enabled: yes
+      filetype: regular
+      filename: ./logs/eve.json
+      types:
+        - alert
+        - flow
+        - mqtt
